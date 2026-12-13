@@ -11,7 +11,7 @@
   <header>
     <span class="eyebrow">thz dev · publicación de clips</span>
     <h1>Política de privacidad</h1>
-    <p class="meta">Vigente desde el 22 de noviembre de 2026 · <a href="#en">English version below</a></p>
+    <p class="meta">Actualizada el 13 de diciembre de 2026 · <a href="#en">English version below</a></p>
   </header>
 
   <div class="resumen"><p><strong>En pocas palabras:</strong> thz dev es una aplicación de escritorio que cada usuario instala en su propio equipo para publicar sus propios videos en su canal de YouTube, su cuenta de TikTok y sus páginas de Facebook. No recoge datos de espectadores, no vende datos y guarda los permisos de acceso solo en la computadora del usuario.</p></div>
@@ -41,9 +41,16 @@
     <ul>
       <li><strong>De YouTube y Google:</strong> la información básica del canal de YouTube del usuario (identificador del canal, nombre y metadatos básicos) y los tokens de acceso para autorizar la subida de videos (Shorts). No se almacenan contraseñas de Google.</li>
       <li><strong>De TikTok:</strong> la información básica de la cuenta del usuario que TikTok entrega al conectar.</li>
-      <li><strong>De Facebook:</strong> el nombre y el identificador de cada página del usuario y el token de acceso para publicar.</li>
+      <li><strong>De Facebook (Meta)</strong> recibimos los identificadores, nombres y permisos de las páginas autorizadas, tokens de acceso y, al sincronizar, cifras de seguidores, títulos, enlaces, miniaturas, fechas y estadísticas de publicaciones como las reproducciones.</li>
       <li><strong>Contenido:</strong> los archivos de video, títulos, descripciones y hashtags preparados por el usuario.</li>
     </ul>
+  </section>
+
+  <section>
+    <h2 id="facebook">Facebook y páginas de Meta</h2>
+    <p>Al conectar Facebook, thz dev utiliza la API Graph de Meta para mostrar tus páginas, consultar sus publicaciones y estadísticas y publicar Reels en la página que elijas. Para publicar enviamos a Meta el video y el texto que apruebas. No te pedimos tu contraseña de Facebook.</p>
+    <p>Los permisos solicitados para estas funciones son <code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>read_insights</code> y <code>pages_manage_posts</code>. Consulta la <a href="https://www.facebook.com/privacy/policy/">Política de privacidad de Meta</a>.</p>
+    <p><a href="eliminacion.html">Cómo desconectar thz dev y eliminar tus datos de Facebook</a></p>
   </section>
 
   <section>
@@ -51,35 +58,40 @@
     <ul>
       <li>No recoge nombres, fotos, mensajes ni datos de suscriptores, espectadores o comentaristas.</li>
       <li>No sube contenido automáticamente sin la orden o configuración previa del usuario.</li>
-      <li>No comparte, vende ni cede datos a terceros, ni los utiliza para publicidad.</li>
+      <li>No vende datos de Facebook ni los usa para publicidad.</li>
     </ul>
   </section>
 
   <section>
     <h2>5. Dónde se guardan los datos</h2>
-    <p>Los tokens de acceso y los archivos de configuración se almacenan únicamente de forma local en el ordenador de cada usuario (en el directorio `.credentials/`). La aplicación no opera servidores en la nube ni bases de datos de terceros.</p>
+    <p>Las credenciales, la configuración y los datos sincronizados de Facebook se guardan en el equipo del usuario hasta que este los elimine. Un permiso puede caducar antes. La revocación en Facebook no borra por sí sola los registros locales.</p>
+    <p>Si activas el análisis opcional en la nube, la aplicación envía a OpenRouter instrucciones de edición, transcripciones y señales descriptivas del video. Esta función no necesita los tokens de Facebook ni envía los archivos de audio o video. Si prefieres mantener el análisis en tu equipo, elige el modo local.</p>
   </section>
 
   <section>
     <h2>6. Revocación y eliminación de datos</h2>
-    <p>El usuario puede revocar el acceso a su cuenta de Google/YouTube en cualquier momento desde la <a href="https://myaccount.google.com/permissions" target="_blank">Página de configuración de seguridad de Google</a> o eliminando los archivos locales de credenciales en su ordenador.</p>
+    <p>Para Facebook, sigue las <a href="eliminacion.html">instrucciones de eliminación de datos de thz dev</a>. Para consultas de privacidad o solicitudes de eliminación, escribe a <a href="mailto:chrisebay.3009@gmail.com?subject=thz%20dev%20-%20Facebook">chrisebay.3009@gmail.com</a>. No envíes contraseñas ni tokens.</p>
+    <p>El usuario puede revocar el acceso a su cuenta de Google/YouTube en cualquier momento desde la <a href="https://myaccount.google.com/permissions" target="_blank">Página de configuración de seguridad de Google</a>. Para borrar las credenciales locales, elimina también los archivos correspondientes de tu equipo.</p>
   </section>
 
   <div class="idioma" id="en" lang="en">
     <section>
       <h2>Privacy Policy (English)</h2>
-      <p><strong>Effective date:</strong> November 22, 2026.</p>
+      <p><strong>Effective date:</strong> December 13, 2026.</p>
       <p>thz dev is a desktop app for content creators. Each user installs it on their own computer and connects their own YouTube, TikTok, and Facebook accounts to upload their own video clips. It uses YouTube API Services.</p>
       <ul>
         <li><strong>YouTube API Services:</strong> This app uses YouTube API Services. By using this application, you agree to be bound by the <a href="https://www.youtube.com/t/terms" target="_blank">YouTube Terms of Service</a> and acknowledge the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</li>
         <li><strong>Data Usage:</strong> Access tokens and basic channel/account info are used solely for uploading the user's own video content and retrieving basic publishing metrics. No viewer or subscriber data is collected or stored.</li>
         <li><strong>Storage:</strong> All tokens and credentials are stored strictly in local files on the user's machine.</li>
+        <li><strong>Facebook (Meta)</strong> provides authorized Page names, IDs, access tokens, follower counts, post metadata and aggregate insights. We use these to show Pages, sync performance and publish the video and text you approve. Local records remain until removed. We do not sell Facebook data or use it for advertising.</li>
+        <li>Optional cloud editing analysis sends text, transcripts and scene signals to OpenRouter. It does not send video files, audio files or Facebook credentials.</li>
+        <li><a href="eliminacion.html#en">Remove Facebook access and delete your data</a> or contact <a href="mailto:chrisebay.3009@gmail.com?subject=thz%20dev%20-%20Facebook">chrisebay.3009@gmail.com</a>.</li>
         <li><strong>Revocation:</strong> Access can be revoked at any time via the <a href="https://myaccount.google.com/permissions" target="_blank">Google Security Settings page</a>.</li>
       </ul>
     </section>
   </div>
 
-  <footer><a href="index.html">thz dev</a> · <a href="terminos.html">Términos del servicio / Terms of Service</a></footer>
+  <footer><a href="index.html">thz dev</a> · <a href="terminos.html">Términos del servicio / Terms of Service</a> · <a href="eliminacion.html">Eliminación de datos / Data deletion</a></footer>
 </main>
 </body>
 </html>
